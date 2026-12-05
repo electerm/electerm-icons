@@ -2,8 +2,6 @@
 
 A lightweight TypeScript library providing essential file type icons plus a curated set of connection icons (operating systems, server software, databases, clouds, AI vendors, runtimes), similar to vscode-icons but with only the icons that are actually used.
 
-[Electerm documentation](https://docs.electerm.org)
-
 ## Features
 
 - 🎯 **Essential Icons Only**: 48 file type icons and 95 connection icons
